@@ -1,3 +1,41 @@
 {
-  "extends": "@react-native/typescript-config/tsconfig.json"
+  "extends": "@react-native/typescript-config/tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "module": "esnext",
+    "paths": {
+      "@atoms": ["src/atoms"],
+      "@atoms/*": ["src/atoms/*"],
+      "@molecules": ["src/molecules"],
+      "@molecules/*": ["src/molecules/*"],
+      "@organisms": ["src/organisms"],
+      "@organisms/*": ["src/organisms/*"],
+      "@templates": ["src/templates"],
+      "@templates/*": ["src/templates/*"],
+      "@screens/*": ["src/screens/*"],
+      "@navigation": ["src/navigation"],
+      "@navigation/*": ["src/navigation/*"],
+      "@store": ["src/store"],
+      "@store/*": ["src/store/*"],
+      "@services/*": ["src/services/*"],
+      "@hooks": ["src/hooks"],
+      "@hooks/*": ["src/hooks/*"],
+      "@theme": ["src/theme"],
+      "@theme/*": ["src/theme/*"],
+      "@utils": ["src/utils"],
+      "@utils/*": ["src/utils/*"],
+      "@models": ["src/types"],
+      "@models/*": ["src/types/*"],
+      "@constants": ["src/constants"],
+      "@constants/*": ["src/constants/*"],
+      "@storage": ["src/storage"],
+      "@storage/*": ["src/storage/*"],
+      "@app/*": ["src/app/*"]
+    },
+    "types": ["react-native", "jest"],
+    "strict": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*", "App.tsx", "index.js"],
+  "exclude": ["node_modules", "__tests__", "android", "ios"]
 }
